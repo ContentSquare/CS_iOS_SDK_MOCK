@@ -55,7 +55,7 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ContentsquareModule",
-            url: "https://github.com/ContentSquare/CS_iOS_SDK_MOCK/releases/download/4.54.0-rc.7/ContentsquareModuleSwiftPackage.xcframework.zip",
-            checksum: "9b62f67b9a55ec401408563d6fbce2b2d133f0fd7f6bb9af01c65808b2a3f1d2"),
+            url: "https://github.com/ContentSquare/CS_iOS_SDK_MOCK/releases/download/4.53.5-rc.2/ContentsquareModuleSwiftPackage.xcframework.zip",
+            checksum: "4399dc627aba92bdaf7c579ec7429bffc4bf21f1b34ea657138821c7cb9ca7a6"),
     ]
 )
