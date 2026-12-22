@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
 s.name = 'CS_iOS_SDK_STATIC'
-s.version = '4.54.0-rc.4'
+s.version = '4.54.0-rc.7'
 s.summary = 'Contentsquare UX SDK for iOS'
 s.homepage = 'https://docs.contentsquare.com/ios'
 s.author = { 'Romain Bouic' => 'romain.bouic@contentsquare.com' }
@@ -28,10 +28,10 @@ s.swift_version = '5.1'
 s.ios.deployment_target = '13.0'
     s.ios.vendored_frameworks = 'ContentsquareModule.xcframework'
 s.resource_bundles = {'CS_iOS_SDK_STATIC' => ['**/ios-arm64/**/*.xcprivacy']}
-s.source = { :http => 'https://github.com/ContentSquare/CS_iOS_SDK_MOCK/releases/download/4.54.0-rc.4/ContentsquareModulePodStatic.xcframework.zip', :flatten  => true, :sha256 => '7c474a519d3bcd1ffaa6f09b93aa6047a9ca89e891b6dd1a8dbdf0b6b6fb0d87' }
+s.source = { :http => 'https://github.com/ContentSquare/CS_iOS_SDK_MOCK/releases/download/4.54.0-rc.7/ContentsquareModulePodStatic.xcframework.zip', :flatten  => true }
 s.resource = 'Resources/ContentsquareBundle.bundle'
 s.dependency 'CSSwiftProtobuf', '1.33.3'
-s.dependency 'CSCrashReporter', '1.0.3'
-s.dependency 'ContentsquareCore', '0.2.5'
-s.dependency 'ContentsquareUICore', '0.3.1'
+s.dependency 'CSCrashReporter', '1.0.1'
+s.dependency 'ContentsquareCore', '0.2.4'
+s.dependency 'ContentsquareUICore', '0.2.1'
 end
